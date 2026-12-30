@@ -18,7 +18,7 @@ public sealed class VoxelVisibleSpawns : Mod
     public override void Load()
     {
         var voxel = ModLoader.GetMod("TerraVoxel");
-        if (voxel.Version != new Version(0, 1, 146)) {
+        if (voxel.Version != new Version(0, 1, 146) && voxel.Version != new Version(0, 1, 149)) {
             Logger.Warn($"TerraVoxel {voxel.Version} is unverified. No visibility changes applied.");
             return;
         }

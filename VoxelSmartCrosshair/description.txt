@@ -1,0 +1,1 @@
+Shows a hollow white circle when Smart Cursor is on. Keeps the original crosshair when off. Respects the Crosshair setting and shoulder camera. Requires TerraVoxel 0.1.149.

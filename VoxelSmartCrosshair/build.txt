@@ -1,0 +1,6 @@
+displayName = TerraVoxel Smart Crosshair
+author = Codex
+version = 1.0.0
+modReferences = TerraVoxel
+includeSource = true
+side = Client

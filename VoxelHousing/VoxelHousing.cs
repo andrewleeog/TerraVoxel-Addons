@@ -24,7 +24,7 @@ public sealed class VoxelHousing : Mod
     public override void Load()
     {
         var voxel = ModLoader.GetMod("TerraVoxel");
-        if (voxel.Version != new Version(0,1,146)) {
+        if (voxel.Version != new Version(0, 1, 146) && voxel.Version != new Version(0, 1, 149)) {
             Logger.Warn("Housing filter inactive for unverified TerraVoxel " + voxel.Version);
             return;
         }
@@ -83,7 +83,7 @@ public sealed class VoxelHousing : Mod
         return room;
     }
 
-    // TerraVoxel 0.1.146 CellKey packs signed 22-bit X/Z and biased 20-bit Y.
+    // TerraVoxel 0.1.146 and 0.1.149 CellKey packs signed 22-bit X/Z and biased 20-bit Y.
     static void Bounds(Room r, out (int x,int y,int z) center, out int across, out int up)
     {
         int x0=r.HomeX,x1=x0,y0=r.HomeY,y1=y0,z0=r.HomeZ,z1=z0;

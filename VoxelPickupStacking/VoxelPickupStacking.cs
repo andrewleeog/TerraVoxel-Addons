@@ -14,7 +14,7 @@ public sealed class VoxelPickupStacking : Mod
     public override void Load()
     {
         var version = ModLoader.GetMod("TerraVoxel").Version;
-        if (version != new Version(0, 1, 146)) {
+        if (version != new Version(0, 1, 146) && version != new Version(0, 1, 149)) {
             Logger.Warn($"Pickup stacking inactive for unverified TerraVoxel {version}.");
             return;
         }

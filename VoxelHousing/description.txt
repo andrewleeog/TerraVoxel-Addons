@@ -1,1 +1,1 @@
-For TerraVoxel 0.1.146. Rooms with only their original generated tables and chairs no longer count as NPC housing. Move a table or chair to a new position, add one, or use a different kind to claim a room. Does not edit the world or the original mod.
+For TerraVoxel 0.1.146 or 0.1.149. Rooms with only their original generated tables and chairs no longer count as NPC housing. Move a table or chair to a new position, add one, or use a different kind to claim a room. Does not edit the world or the original mod.
