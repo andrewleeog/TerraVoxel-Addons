@@ -1,0 +1,1 @@
+Groups matching pickups for the full 1.85-second label lifetime. Fixed HUD positions ignore pickup location. At Item retains spatial grouping. Requires TerraVoxel 0.1.146.
