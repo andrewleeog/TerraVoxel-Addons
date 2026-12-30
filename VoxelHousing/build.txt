@@ -1,0 +1,5 @@
+displayName = TerraVoxel Housing
+author = Codex
+version = 1.0.0
+modReferences = TerraVoxel
+includeSource = true

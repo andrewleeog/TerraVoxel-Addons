@@ -1,0 +1,1 @@
+Allows visible spawn points at least 30 blocks from the player in TerraVoxel 0.1.146. Closer points keep the original visibility checks. Shared placement routines can also affect critters. Does not change spawn rates or caps.
