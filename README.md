@@ -1,8 +1,8 @@
 # TerraVoxel Add-ons
 
-Four independent, unofficial tModLoader add-ons for [3D Terraria (TerraVoxel)](https://steamcommunity.com/sharedfiles/filedetails/?id=3856027527). Install any combination. They apply changes in memory and leave the original mod package untouched.
+Five independent, unofficial tModLoader add-ons for [3D Terraria (TerraVoxel)](https://steamcommunity.com/sharedfiles/filedetails/?id=3856027527). Install any combination. They apply changes in memory and leave the original mod package untouched.
 
-**Compatibility** — All four add-ons support **TerraVoxel 0.1.149** on tModLoader 2026.10.3.1. Visible Spawns, Housing and Pickup Stacking (v1.0.1) also support 0.1.146. Smart Crosshair (v1.0.0) requires 0.1.149. Each add-on skips its changes on unverified versions.
+**Compatibility** — All five add-ons support **TerraVoxel 0.1.149** on tModLoader 2026.10.3.1. Visible Spawns, Housing and Pickup Stacking (v1.0.1) also support 0.1.146. Smart Crosshair and Amethyst Homing (both v1.0.0) require 0.1.149. Each add-on skips its changes on unverified versions.
 
 | Add-on | Download | Source |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ Four independent, unofficial tModLoader add-ons for [3D Terraria (TerraVoxel)](h
 | Housing | [VoxelHousing.tmod](https://github.com/andrewleeog/TerraVoxel-Addons/raw/refs/heads/main/downloads/VoxelHousing.tmod) | [C#](VoxelHousing/) |
 | Pickup Stacking | [VoxelPickupStacking.tmod](https://github.com/andrewleeog/TerraVoxel-Addons/raw/refs/heads/main/downloads/VoxelPickupStacking.tmod) | [C#](VoxelPickupStacking/) |
 | Smart Crosshair | [VoxelSmartCrosshair.tmod](https://github.com/andrewleeog/TerraVoxel-Addons/raw/refs/heads/main/downloads/VoxelSmartCrosshair.tmod) | [C#](VoxelSmartCrosshair/) |
+| Amethyst Homing | [VoxelAmethystHoming.tmod](https://github.com/andrewleeog/TerraVoxel-Addons/raw/refs/heads/main/downloads/VoxelAmethystHoming.tmod) | [C#](VoxelAmethystHoming/) |
 
 ## Install
 
@@ -38,6 +39,12 @@ In **Below Buffs**, **Beside Hotbar** and **Bottom Left**, pickups merge regardl
 ## Smart Crosshair
 
 Shows a hollow white circle while Smart Cursor is active and the usual cross when it is off. The ring follows the shoulder camera and respects the Crosshair setting. Both hold and toggle controls work. This add-on runs on the client.
+
+## Amethyst Homing
+
+Friendly Amethyst Bolts turn toward the nearest visible enemy within **31.25 blocks**. The add-on adapts vanilla Terraria's steering and acceleration to three dimensions. TerraVoxel handles visibility, collisions and damage. Other gem staves keep their usual behavior.
+
+For multiplayer, install the add-on on the server and all clients.
 
 ## Build from source
 

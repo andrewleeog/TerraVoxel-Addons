@@ -1,0 +1,1 @@
+Restores homing for friendly Amethyst Bolts in TerraVoxel 0.1.149. Bolts turn toward nearby visible enemies in three dimensions.
